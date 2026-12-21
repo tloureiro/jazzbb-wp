@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Update Vite to 7.3.8 to patch CVE-2026-140097 in the development server.
 - Update the shared `markdown-it` parser to 14.3.3 for the inline-HTML and
   multiline-reference denial-of-service fixes; exercise both bundled parsers and
   clipboard/save integration in Chromium.
